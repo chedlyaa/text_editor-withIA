@@ -1,0 +1,5 @@
+language-tool-python
+transformers
+torch
+flask
+flask-cors
